@@ -1,13 +1,14 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore Twin Cities Backgammon Club events, tournaments, and social games on our Meetup calendar.">
-  <title>Club Calendar | Twin Cities Backgammon Club</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="communications.css">
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Explore Twin Cities Backgammon Club events, tournaments, and social games on our Meetup calendar." name="description"/>
+<title>Club Calendar | Twin Cities Backgammon Club</title>
+<link href="styles.css" rel="stylesheet"/>
+<link href="communications.css" rel="stylesheet"/>
+<style>
     :root { --green:#0c4b42; --ink:#17342f; --cream:#f7f5ef; }
     body { margin:0; background:var(--cream); color:var(--ink); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
     .calendar-header { background:white; border-bottom:1px solid #e5e9e4; }
@@ -27,35 +28,24 @@
     .calendar-footer a { color:white; }
     @media(max-width:640px) { .calendar-main { padding:28px 14px 42px; } .calendar-nav { padding:14px; } .calendar-links { gap:12px; } }
   </style>
-</head>
+<link href="/mobile-nav.css" rel="stylesheet"/></head>
 <body>
-  <header class="calendar-header">
-    <nav class="calendar-nav" aria-label="Main navigation">
-      <a class="calendar-brand" href="index.html">Twin Cities Backgammon Club 🎲</a>
-      <div class="calendar-links">
-        <a href="index.html">Home</a>
-        <a href="play.html">Play With Us</a>
-        <a href="calendar.html" aria-current="page">Calendar</a>
-        <a href="standings.html">Standings</a>
-        <a href="about.html">About &amp; Contact</a>
-      </div>
-    </nav>
-  </header>
-  <main class="calendar-main">
-    <div class="calendar-eyebrow">Live Meetup events</div>
-    <h1>Club Calendar</h1>
-    <p class="calendar-intro">Find upcoming Twin Cities Backgammon Club tournaments, social gatherings, and special events. Browse by month or switch to a list to find your next game. Public event information is maintained on <a href="https://www.meetup.com/twin-cities-backgammon-club/">Meetup</a>.</p>
-    <section class="calendar-widget" aria-label="Full club events calendar">
-      <div class="sk-meetup-event" data-embed-id="25738041"></div>
-      <script src="https://widgets.sociablekit.com/meetup-group-events/widget.js" defer></script>
-    </section>
-    <aside class="calendar-note">
-      <strong>Looking for a private chouette?</strong> Regular private games on Mondays and Fridays aren't necessarily shown on this public calendar. See <a href="play.html">Play With Us</a> for details about the Chouette WhatsApp group.
+<header class="site-header"><a class="site-brand" href="/">Twin Cities Backgammon Club 🎲</a><button aria-controls="site-links" aria-expanded="false" class="site-menu-toggle" type="button"><span aria-hidden="true" class="site-menu-icon">☰</span><span>Menu</span></button><nav aria-label="Main navigation" class="site-links" id="site-links"><a href="/">Home</a><a href="/play.html">Play With Us</a><a aria-current="page" href="/calendar.html">Calendar</a><a href="/standings.html">Standings</a><a href="/about.html">About &amp; Contact</a></nav></header>
+<main class="calendar-main">
+<div class="calendar-eyebrow">Live Meetup events</div>
+<h1>Club Calendar</h1>
+<p class="calendar-intro">Find upcoming Twin Cities Backgammon Club tournaments, social gatherings, and special events. Browse by month or switch to a list to find your next game. Public event information is maintained on <a href="https://www.meetup.com/twin-cities-backgammon-club/">Meetup</a>.</p>
+<section aria-label="Full club events calendar" class="calendar-widget">
+<div class="sk-meetup-event" data-embed-id="25738041"></div>
+<script defer="" src="https://widgets.sociablekit.com/meetup-group-events/widget.js"></script>
+</section>
+<aside class="calendar-note">
+<strong>Looking for a private chouette?</strong> Regular private games on Mondays and Fridays aren't necessarily shown on this public calendar. See <a href="play.html">Play With Us</a> for details about the Chouette WhatsApp group.
     </aside>
-  </main>
-  <footer class="calendar-footer">
-    <p><a href="index.html">Home</a> · <a href="play.html">Play With Us</a> · <a href="calendar.html">Calendar</a> · <a href="standings.html">Standings</a> · <a href="about.html">About &amp; Contact</a></p>
-    <small>Twin Cities Backgammon Club · Over 50 years of backgammon and camaraderie in Minnesota</small>
-  </footer>
-</body>
+</main>
+<footer class="calendar-footer">
+<p><a href="index.html">Home</a> · <a href="play.html">Play With Us</a> · <a href="calendar.html">Calendar</a> · <a href="standings.html">Standings</a> · <a href="about.html">About &amp; Contact</a></p>
+<small>Twin Cities Backgammon Club · Over 50 years of backgammon and camaraderie in Minnesota</small>
+</footer>
+<script defer="True" src="/mobile-nav.js"></script></body>
 </html>

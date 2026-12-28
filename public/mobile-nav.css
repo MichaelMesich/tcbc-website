@@ -1,0 +1,80 @@
+/* Shared responsive navigation for Twin Cities Backgammon Club */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 16px max(24px, calc((100vw - 1240px)/2));
+  background: #fff;
+  color: #17342f;
+  border-bottom: 1px solid #e4e8e4;
+  position: relative;
+  z-index: 30;
+}
+.site-header .site-brand {
+  color: #0c4b42;
+  text-decoration: none;
+  font: 800 clamp(1rem, 1.7vw, 1.25rem)/1.25 system-ui, -apple-system, 'Segoe UI', sans-serif;
+  min-width: 0;
+}
+.site-header .site-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 1.4vw, 20px);
+  flex-wrap: wrap;
+}
+.site-header .site-links a {
+  color: #17342f;
+  text-decoration: none;
+  font: 650 .9rem/1.4 system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+.site-header .site-links a:hover,
+.site-header .site-links a[aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
+.site-header .site-menu-toggle { display: none; }
+.site-header a:focus-visible, .site-header button:focus-visible {
+  outline: 3px solid #e8b85f;
+  outline-offset: 3px;
+}
+@media (max-width: 850px) {
+  .site-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 18px;
+  }
+  .site-header .site-brand { font-size: clamp(.95rem, 3.5vw, 1.15rem); }
+  .site-header .site-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 12px;
+    background: #fff;
+    color: #0c4b42;
+    border: 1px solid #b9c9c3;
+    border-radius: 8px;
+    font: 700 .95rem/1.25 system-ui, -apple-system, 'Segoe UI', sans-serif;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .site-header .site-menu-icon { font-size: 1.15rem; line-height: 1; }
+  .site-header .site-links {
+    display: none;
+    grid-column: 1 / -1;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 7px 0 0;
+    border-top: 1px solid #e4e8e4;
+  }
+  .site-header .site-links.is-open { display: flex; }
+  .site-header .site-links a {
+    display: block;
+    padding: 12px 10px;
+    border-radius: 7px;
+    font-size: 1rem;
+  }
+  .site-header .site-links a:hover,
+  .site-header .site-links a:focus-visible { background: #edf5f1; }
+}
