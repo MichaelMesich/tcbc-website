@@ -9,3 +9,6 @@
 .tcbc-footer{background:#0c4b42;color:#fff;padding:25px 20px;text-align:center}.tcbc-footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin:0 0 12px}.tcbc-footer a{color:#fff;text-decoration:underline}
 @media(max-width:700px){.tcbc-connect-grid{grid-template-columns:1fr}.tcbc-connect{margin:30px 16px;padding:20px}}
 
+
+/* Full club name in the header */
+header .brand{max-width:100%;white-space:normal;line-height:1.25}
