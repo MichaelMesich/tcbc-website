@@ -1,10 +1,11 @@
-TCBC SociableKIT update for existing starter repository
+TCBC Play With Us page update
 
 1. Extract this ZIP.
-2. Copy public/index.html into your cloned tcbc-website/public folder, replacing the original.
-3. Keep your existing public/styles.css and firebase.json.
-4. Delete public/app.js, public/events.json, scripts/sync_meetup.py, and .github/workflows/calendar.yml from your clone.
-5. In GitHub Desktop, commit and Push origin.
-6. Deploy to a temporary Firebase Hosting address and confirm the widget loads and shows the full calendar.
+2. Copy public/play.html and public/play.css into your local tcbc-website/public folder.
+3. In public/index.html, change the navigation link for Play with us from href="#play" to href="/play.html". Optionally change the two play-card links from #events to /play.html.
+4. In GitHub Desktop, commit and Push origin.
+5. In the VS Code terminal, run firebase deploy --only hosting.
+6. Visit your Firebase test address followed by /play.html.
 
-SociableKIT embed ID: 25490203. No GitHub scheduled calendar sync is needed.
+This update leaves the SociableKIT calendar on the existing homepage unchanged.
+Please verify event fees and all public schedule details before final launch.
