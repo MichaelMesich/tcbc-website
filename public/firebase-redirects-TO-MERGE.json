@@ -1,0 +1,19 @@
+{
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "type": 301
+    },
+    {
+      "source": "/thurs-standings.html",
+      "destination": "/standings.html",
+      "type": 301
+    },
+    {
+      "source": "/monday-standings.html",
+      "destination": "/standings.html",
+      "type": 301
+    }
+  ]
+}
