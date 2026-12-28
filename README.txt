@@ -1,10 +1,11 @@
-TCBC Viking Classic homepage update
+Viking Classic themed card update
 
-1. Extract this ZIP.
-2. Copy public/index.html and public/home-additions.css into your local tcbc-website/public folder. Replace the existing index.html.
-3. Keep public/styles.css, play.html, standings.html, and all other existing files.
-4. In GitHub Desktop, review changes, commit as "Add Viking Classic homepage feature", and Push origin.
-5. In the VS Code terminal, run: firebase deploy --only hosting
-6. Review the homepage at the Firebase test address.
+This package includes a replacement section and a complete stylesheet.
 
-This update retains the SociableKIT widget (embed ID 25490203) and links to Play With Us and Standings.
+1. Copy public/viking-theme.css into your local tcbc-website/public folder.
+2. Open public/index.html in VS Code.
+3. Replace the entire existing <section id="viking" ...> ... </section> with the contents of viking-section.html.
+4. In the <head> of index.html, add <link rel="stylesheet" href="viking-theme.css"> after the existing CSS links.
+5. Commit and push in GitHub Desktop, then run firebase deploy --only hosting.
+
+The logo is linked from the official Viking Classic website. If it does not load or remote linking is restricted, download an authorized copy of the club's logo and change the image src to a local file in public/.
