@@ -1,11 +1,10 @@
-TCBC Play With Us page update
+TCBC Standings page update
 
 1. Extract this ZIP.
-2. Copy public/play.html and public/play.css into your local tcbc-website/public folder.
-3. In public/index.html, change the navigation link for Play with us from href="#play" to href="/play.html". Optionally change the two play-card links from #events to /play.html.
-4. In GitHub Desktop, commit and Push origin.
-5. In the VS Code terminal, run firebase deploy --only hosting.
-6. Visit your Firebase test address followed by /play.html.
+2. Copy public/standings.html and public/standings.css into your tcbc-website/public folder.
+3. Add a navigation link to /standings.html on your homepage and Play With Us page.
+4. Commit and push using GitHub Desktop.
+5. Run firebase deploy --only hosting in the VS Code terminal.
+6. Check /standings.html on desktop and mobile. If Backgames.org blocks iframe embedding, use the direct links already included on the page.
 
-This update leaves the SociableKIT calendar on the existing homepage unchanged.
-Please verify event fees and all public schedule details before final launch.
+Both embeds use the URLs and club ID 134 you supplied.
