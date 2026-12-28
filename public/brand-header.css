@@ -1,0 +1,20 @@
+/* Twin Cities Backgammon Club brand header. Works alongside mobile-nav.css. */
+.site-header .site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  text-decoration: none;
+}
+.site-header .site-brand img {
+  display: block;
+  width: 56px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.site-header .site-brand span { line-height: 1.2; }
+@media (max-width: 850px) {
+  .site-header .site-brand { gap: 7px; }
+  .site-header .site-brand img { width: 39px; height: 36px; }
+}
