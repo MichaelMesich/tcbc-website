@@ -8,3 +8,6 @@
 .tcbc-link{display:inline-block;border-radius:7px;padding:9px 13px;text-decoration:none;font-weight:750;color:white!important;background:var(--wa)}.tcbc-link:hover{filter:brightness(.9)}.tcbc-link.meet{background:var(--meet)}.tcbc-link.fb{background:var(--fb)}.tcbc-link.email{background:#72500b}.tcbc-connect .note{font-size:.91rem}
 .tcbc-footer{background:#0c4b42;color:#fff;padding:25px 20px;text-align:center}.tcbc-footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin:0 0 12px}.tcbc-footer a{color:#fff;text-decoration:underline}
 @media(max-width:700px){.tcbc-connect-grid{grid-template-columns:1fr}.tcbc-connect{margin:30px 16px;padding:20px}}
+
+/* Mailchimp subscription form */
+.tcbc-mailchimp label{display:block;font-weight:750;margin:0 0 8px}.tcbc-mailchimp-row{display:flex;flex-wrap:wrap;gap:10px}.tcbc-mailchimp input[type=email]{min-width:220px;flex:1;border:1px solid #aab9b0;border-radius:7px;padding:12px;font:inherit}.tcbc-mailchimp button{border:0;border-radius:7px;padding:12px 22px;background:#72500b;color:white;font:inherit;font-weight:750;cursor:pointer}.tcbc-mailchimp button:hover{background:#593d06}.tcbc-honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
