@@ -1,1 +1,38 @@
-{"hosting":{"public":"public","ignore":["firebase.json","**/.*","**/node_modules/**"],"headers":[{"source":"/events.json","headers":[{"key":"Cache-Control","value":"public,max-age=300"}]}]}}
+{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "headers": [
+      {
+        "source": "/events.json",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public,max-age=300"
+          }
+        ]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/index.html",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/thurs-standings.html",
+        "destination": "/standings.html",
+        "type": 301
+      },
+      {
+        "source": "/monday-standings.html",
+        "destination": "/standings.html",
+        "type": 301
+      }
+    ]
+  }
+}
